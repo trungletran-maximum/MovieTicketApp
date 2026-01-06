@@ -55,8 +55,6 @@ public class SuccessTopUpActivity extends AppCompatActivity {
                 if (task.isSuccessful()) {
                     DocumentSnapshot document = task.getResult();
                     if (document.exists()) {
-//                        InforBooked.getInstance().total += Integer.parseInt(String.valueOf(document.get("wallet")));
-
 
 
                      int wallet =Integer.parseInt(String.valueOf(document.get("Wallet")))+ Integer.parseInt(intent.getStringExtra("selectedPrice"));
@@ -70,9 +68,7 @@ public class SuccessTopUpActivity extends AppCompatActivity {
                 }
             }
         });
-        //int wallet = FirebaseRequest.database.collection("Users").document(FirebaseRequest.mAuth.getUid()).get("wallet"). + Integer.parseInt(intent.getStringExtra("selectedPrice"));
-     //   FirebaseRequest.database.collection("Users").document(FirebaseRequest.mAuth.getUid()).update("wallet", wallet);
-       // InforBooked.getInstance().total+= Integer.parseInt(intent.getStringExtra("selectedPrice"));
+        
         backWalletBtn.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
@@ -88,3 +84,4 @@ public class SuccessTopUpActivity extends AppCompatActivity {
         });
     }
 }
+//da check

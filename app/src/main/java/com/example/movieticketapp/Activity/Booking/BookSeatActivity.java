@@ -192,13 +192,6 @@ public class BookSeatActivity extends AppCompatActivity implements View.OnClickL
                     i.putExtras(bundle);
 
 
-//                    i.putExtra("dateBooked", dateBooked);
-//                    i.putExtra("timeBooked", timeBooked);
-//                    i.putExtra("selectedFilm", selectedFilm);
-//                    i.putExtra("cinemaName",nameCinemaTv.getText().toString());
-//                    i.putExtra("price",priceTv.getText());
-//                    i.putExtra("price",priceTv.getText());
-//                    i.putStringArrayListExtra("seats", (ArrayList<String>) selectedIds);
                     startActivity(i);
                 }
 
@@ -293,3 +286,4 @@ public class BookSeatActivity extends AppCompatActivity implements View.OnClickL
         super.onStop();
     }
 }
+// cần tets thêm

@@ -58,8 +58,7 @@ public class Formater extends ValueFormatter {
     }
 
     /**
-     * Formats each number properly. Special thanks to Roman Gromov
-     * (https://github.com/romangromov) for this piece of code.
+     
      */
     private String makePretty(double number) {
 
