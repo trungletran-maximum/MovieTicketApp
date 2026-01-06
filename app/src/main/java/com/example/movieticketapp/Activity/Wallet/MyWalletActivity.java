@@ -138,11 +138,7 @@ public class MyWalletActivity extends AppCompatActivity {
         });
 
     }
-//    @Override
-//    protected void onStart() {
-//        super.onStart();
-//        movieBookedAdapter.startListening();
-//    }
+
 
 
 
@@ -165,3 +161,4 @@ public class MyWalletActivity extends AppCompatActivity {
 
         }
 }
+//test lai

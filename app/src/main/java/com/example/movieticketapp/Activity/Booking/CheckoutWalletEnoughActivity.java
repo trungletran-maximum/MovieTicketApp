@@ -110,9 +110,6 @@ public class CheckoutWalletEnoughActivity extends AppCompatActivity {
                     selectVoucherBtn.setText(name);
                     totalTv.setText(String.valueOf(Math.round(newTotal)) + " VNĐ");
 
-//                    String title = result.getData().getStringExtra("title") ;
-//                    String date = result.getData().getStringExtra("date") ;
-//                    boolean isDone = result.getData().getBooleanExtra("checked", false) ;
 
 
 
@@ -164,15 +161,14 @@ public class CheckoutWalletEnoughActivity extends AppCompatActivity {
         addServiceToLayout();
 
         film = bundle.getParcelable("selectedFilm");
-       // film = intent.getParcelableExtra("selectedFilm");
+     
         cinema =bundle.getParcelable("cinema");
-       // cinemaName =intent.getStringExtra("cinemaName");
+     
         cinemaNameTv.setText(cinema.getName());
         date = bundle.getString("dateBooked");
-       // date = intent.getStringExtra("dateBooked");
+       
         timeBooked = bundle.getString("timeBooked");
-       // totalService.setText(bundle.getString("total service"));
-       // timeBooked = intent.getStringExtra("timeBooked");
+     
         listDate = date.split("\n");
         Calendar cal=Calendar.getInstance();
         SimpleDateFormat month_date = new SimpleDateFormat("MMM", Locale.ENGLISH);
@@ -199,7 +195,7 @@ public class CheckoutWalletEnoughActivity extends AppCompatActivity {
         });
         int id;
         seats = bundle.getStringArrayList("seats");
-        //seats = intent.getStringArrayListExtra("seats");
+        
         listSeat = "";
         for(int i = 0; i < seats.size(); i++){
             if(i != seats.size() - 1){
@@ -213,7 +209,7 @@ public class CheckoutWalletEnoughActivity extends AppCompatActivity {
         }
         price = bundle.getString("price");
         total = Integer.parseInt(price) + Integer.parseInt(bundle.getString("total service"));
-        //price = intent.getStringExtra("price");
+        
         int initPrice = Integer.parseInt(price) / seats.size();
         priceTv.setText(initPrice + " x " + seats.size());
         seatTv.setText(listSeat);
@@ -263,7 +259,7 @@ public class CheckoutWalletEnoughActivity extends AppCompatActivity {
                                         String month_name = monthformat.format(time.toDate());
                                       //  String timeBook = timeBooked + ", " + listDate[0] + " "+month_name+" " + listDate[1];
 
-                                       // Log.e("f",doc.get("nameCinema").toString() + " " +cinemaName + doc.get("nameFilm").toString()+ " " +film.getName() +timeFormat.format(time.toDate()) + " " + timeBooked + dateFormat.format(time.toDate()) + date  );
+                                       
                                         if(doc.get("cinemaID").toString().equals(cinema.getCinemaID()) && doc.get("filmID").toString().equals(film.getId()) && timeFormat.format(time.toDate()).equals(timeBooked) && dateFormat.format(time.toDate()).equals(date)){
                                             List<String> listSeats = (List<String>) doc.get("bookedSeat");
 
@@ -339,3 +335,4 @@ public class CheckoutWalletEnoughActivity extends AppCompatActivity {
         }
     }
 }
+//can check lai

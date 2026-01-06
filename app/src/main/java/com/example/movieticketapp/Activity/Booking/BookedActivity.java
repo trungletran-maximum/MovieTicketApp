@@ -83,7 +83,7 @@ public class BookedActivity extends AppCompatActivity {
         firestore = FirebaseFirestore.getInstance();
         countryAutoTv = findViewById(R.id.countryAutoTv);
 
-        // 🔥 CHỈ THÊM DÒNG NÀY – KHÔNG SỬA GÌ KHÁC
+        
         countryAutoTv.setInputType(0);
 
         listCity = new ArrayList<>();
@@ -269,3 +269,4 @@ public class BookedActivity extends AppCompatActivity {
                 });
     }
 }
+//fixed
