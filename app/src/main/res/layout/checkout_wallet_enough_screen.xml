@@ -8,63 +8,68 @@
     tools:context=".Activity.Booking.CheckoutWalletEnoughActivity">
 
     <ImageView
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
         android:id="@+id/btnBack"
         android:layout_width="30dp"
         android:layout_height="30dp"
         android:layout_marginLeft="24dp"
         android:layout_marginTop="36dp"
-        android:src="@drawable/ic_back" />
+        android:src="@drawable/ic_back"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
 
     <TextView
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
         android:id="@+id/txtViewCheckoutMovie"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Checkout Movie"
         android:fontFamily="@font/montserrat600"
         android:textSize="20sp"
-        android:layout_centerHorizontal="true"
         android:gravity="center_horizontal"
-        android:layout_marginTop="36dp" />
-    <ScrollView
-        app:layout_constraintTop_toTopOf="@+id/txtViewCheckoutMovie"
-        android:layout_width="match_parent"
-        android:layout_marginTop="120dp"
+        android:layout_marginTop="36dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
 
-        android:layout_height="match_parent">
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="120dp"
+        app:layout_constraintTop_toTopOf="@id/txtViewCheckoutMovie">
+
         <LinearLayout
-            android:paddingBottom="60dp"
             android:id="@+id/checkoutinfo"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:layout_centerHorizontal="true"
-            android:paddingLeft="20dp"
             android:orientation="vertical"
-            android:paddingRight="20dp">
+            android:paddingLeft="20dp"
+            android:paddingRight="20dp"
+            android:paddingBottom="60dp">
+
             <ListView
                 android:id="@+id/movieInfoView"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:scrollbars="none"/>
+
             <View
                 android:id="@+id/devider1"
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:layout_marginTop="18dp"
-                android:background="@color/horizontal_line" />
+                android:background="@color/horizontal_line"/>
+
+            <!-- ========== INFO ========== -->
             <LinearLayout
                 android:id="@+id/infoLayout"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical">
+
+                <!-- ID -->
                 <androidx.constraintlayout.widget.ConstraintLayout
-                    android:orientation="horizontal"
                     android:layout_width="match_parent"
-                    android:layout_marginTop="36dp"
-                    android:layout_height="wrap_content">
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="36dp">
+
                     <TextView
                         android:id="@+id/IDOrder"
                         android:layout_width="wrap_content"
@@ -72,25 +77,24 @@
                         android:text="ID Order"
                         android:fontFamily="@font/montserrat400"
                         android:textSize="16sp"
-
-                        android:layout_marginTop="34dp"
                         android:alpha=".8"/>
+
                     <TextView
-                        app:layout_constraintEnd_toEndOf="parent"
                         android:id="@+id/IDOrderValue"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="22081996"
                         android:fontFamily="@font/montserrat400"
                         android:textSize="16sp"
-                        android:layout_marginTop="32dp"
-                        />
+                        app:layout_constraintEnd_toEndOf="parent"/>
                 </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <!-- Cinema -->
                 <androidx.constraintlayout.widget.ConstraintLayout
-                    android:orientation="horizontal"
                     android:layout_width="match_parent"
-                    android:layout_marginTop="18dp"
-                    android:layout_height="wrap_content">
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp">
+
                     <TextView
                         android:id="@+id/Cinema"
                         android:layout_width="wrap_content"
@@ -98,27 +102,23 @@
                         android:text="Cinema"
                         android:fontFamily="@font/montserrat400"
                         android:textSize="16sp"
-                        android:layout_below="@id/devider1"
-                        android:layout_marginTop="72dp"
                         android:alpha=".8"/>
+
                     <TextView
-                        android:textAlignment="viewEnd"
                         android:id="@+id/CinemaValue"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-
                         android:fontFamily="@font/montserrat400"
                         android:textSize="16sp"
-                        app:layout_constraintEnd_toEndOf="parent"
-                        android:layout_marginTop="70dp"
-                        android:layout_alignParentEnd="true"/>
-
+                        app:layout_constraintEnd_toEndOf="parent"/>
                 </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <!-- DateTime -->
                 <androidx.constraintlayout.widget.ConstraintLayout
-                    android:orientation="horizontal"
                     android:layout_width="match_parent"
-                    android:layout_marginTop="18dp"
-                    android:layout_height="wrap_content">
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp">
+
                     <TextView
                         android:id="@+id/DateTime"
                         android:layout_width="wrap_content"
@@ -126,26 +126,24 @@
                         android:text="Date &amp; Time"
                         android:fontFamily="@font/montserrat400"
                         android:textSize="16sp"
-                        android:layout_below="@id/devider1"
-                        android:layout_marginTop="110dp"
                         android:alpha=".8"/>
+
                     <TextView
-                        android:textAlignment="viewEnd"
                         android:id="@+id/DateTimeValue"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Sun May 22,  16:40"
+                        android:text="Sun May 22, 16:40"
                         android:fontFamily="@font/montserrat400"
                         android:textSize="16sp"
-                        app:layout_constraintEnd_toEndOf="parent"
-                        android:layout_marginTop="108dp"
-                        android:layout_alignParentEnd="true"/>
+                        app:layout_constraintEnd_toEndOf="parent"/>
                 </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <!-- Seat -->
                 <androidx.constraintlayout.widget.ConstraintLayout
-                    android:orientation="horizontal"
                     android:layout_width="match_parent"
-                    android:layout_marginTop="18dp"
-                    android:layout_height="wrap_content">
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp">
+
                     <TextView
                         android:id="@+id/SeatNumber"
                         android:layout_width="wrap_content"
@@ -153,26 +151,23 @@
                         android:text="Seat Number"
                         android:fontFamily="@font/montserrat400"
                         android:textSize="16sp"
-                        android:layout_below="@id/devider1"
-                        android:layout_marginTop="148dp"
                         android:alpha=".8"/>
+
                     <TextView
-                        android:textAlignment="viewEnd"
                         android:id="@+id/SeatNumberValue"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="D7,D8,D9"
                         android:fontFamily="@font/montserrat400"
                         android:textSize="16sp"
-                        app:layout_constraintEnd_toEndOf="parent"
-                        android:layout_marginTop="146dp"
-                        android:layout_alignParentEnd="true"/>
+                        app:layout_constraintEnd_toEndOf="parent"/>
                 </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <!-- Price -->
                 <androidx.constraintlayout.widget.ConstraintLayout
-                    android:orientation="horizontal"
                     android:layout_width="match_parent"
-                    android:layout_marginTop="18dp"
-                    android:layout_height="wrap_content">
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp">
 
                     <TextView
                         android:id="@+id/Price"
@@ -181,80 +176,55 @@
                         android:text="Price"
                         android:fontFamily="@font/montserrat400"
                         android:textSize="16sp"
-                        android:layout_below="@id/devider1"
-                        android:layout_marginTop="186dp"
                         android:alpha=".8"/>
+
                     <TextView
-                        android:textAlignment="viewEnd"
                         android:id="@+id/PriceValue"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-
                         android:fontFamily="@font/montserrat400"
                         android:textSize="16sp"
-                        app:layout_constraintEnd_toEndOf="parent"
-                        android:layout_marginTop="184dp"
-                        android:layout_alignParentEnd="true"/>
+                        app:layout_constraintEnd_toEndOf="parent"/>
                 </androidx.constraintlayout.widget.ConstraintLayout>
-                <!--            <androidx.constraintlayout.widget.ConstraintLayout-->
-                <!--                android:orientation="horizontal"-->
-                <!--                android:layout_width="match_parent"-->
-                <!--                android:layout_marginTop="18dp"-->
-                <!--                android:layout_height="wrap_content">-->
-                <!--                <TextView-->
-                <!--                    android:id="@+id/totalServiceTv"-->
-                <!--                    android:layout_width="wrap_content"-->
-                <!--                    android:layout_height="wrap_content"-->
-                <!--                    android:text="Popcorn/Drink"-->
-                <!--                    android:fontFamily="@font/montserrat400"-->
-                <!--                    android:textSize="16sp"-->
-                <!--                    android:layout_below="@id/devider1"-->
-                <!--                    android:layout_marginTop="224dp"-->
-                <!--                    android:alpha=".8"/>-->
-                <!--                <TextView-->
-                <!--                    android:textAlignment="viewEnd"-->
-                <!--                    android:id="@+id/totalService"-->
-                <!--                    android:layout_width="114dp"-->
-                <!--                    android:layout_height="20dp"-->
-                <!--                    android:fontFamily="@font/montserrat400"-->
-                <!--                    android:textSize="16sp"-->
-                <!--                    app:layout_constraintEnd_toEndOf="parent"-->
-                <!--                    android:layout_marginTop="222dp"-->
-                <!--                    android:layout_alignParentEnd="true"/>-->
-                <!--            </androidx.constraintlayout.widget.ConstraintLayout>-->
+
             </LinearLayout>
 
+            <!-- Promotion -->
             <TextView
                 android:layout_marginTop="18dp"
-                android:textSize="18dp"
+                android:textSize="18sp"
                 android:fontFamily="@font/montserrat600"
+                android:text="PROMOTION"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="PROMOTION"/>
+                android:layout_height="wrap_content"/>
+
             <TextView
                 android:id="@+id/selectTv"
+                android:text="Choose a promo card"
                 android:textSize="16sp"
                 android:fontFamily="@font/montserrat400"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Choose a promo card"/>
+                android:layout_height="wrap_content"/>
+
             <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/selectVoucherBtn"
                 android:layout_marginTop="12dp"
                 android:paddingVertical="20dp"
-                android:id="@+id/selectVoucherBtn"
                 android:background="@drawable/dash_background"
                 android:layout_width="match_parent"
                 android:fontFamily="@font/montserrat500"
-                android:textSize="20dp"
+                android:textSize="20sp"
                 android:textAllCaps="false"
                 android:textColor="@color/main_color"
                 android:text="+ Select voucher"
                 android:layout_height="wrap_content"/>
+
+            <!-- TOTAL -->
             <androidx.constraintlayout.widget.ConstraintLayout
-                android:orientation="horizontal"
                 android:layout_width="match_parent"
-                android:layout_marginTop="18dp"
-                android:layout_height="wrap_content">
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp">
+
                 <TextView
                     android:id="@+id/Total"
                     android:layout_width="wrap_content"
@@ -262,41 +232,49 @@
                     android:text="Total"
                     android:fontFamily="@font/montserrat400"
                     android:textSize="16sp"
-                    android:layout_below="@id/devider1"
-                    android:layout_marginTop="224dp"
                     android:alpha=".8"/>
+
                 <TextView
-                    android:textAlignment="viewEnd"
                     android:id="@+id/TotalValue"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-
                     android:fontFamily="@font/montserrat600"
                     android:textSize="16sp"
-                    app:layout_constraintEnd_toEndOf="parent"
-                    android:layout_marginTop="222dp"
-                    android:layout_alignParentEnd="true"/>
+                    app:layout_constraintEnd_toEndOf="parent"/>
             </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- 🔥 weekendNote ĐƯỢC CHUYỂN XUỐNG ĐÂY -->
+            <TextView
+                android:id="@+id/weekendNote"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Giá này áp dụng tăng 10% khi quý khách đặt thứ 7 - chủ nhật"
+                android:textColor="@color/main_color"
+                android:textSize="14sp"
+                android:fontFamily="@font/montserrat400"
+                android:layout_marginTop="8dp"
+                android:visibility="gone"/>
+
             <View
                 android:id="@+id/devider2"
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:layout_marginTop="32dp"
-                android:background="@color/horizontal_line"
-                />
+                android:background="@color/horizontal_line"/>
+
+            <!-- Wallet -->
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="match_parent"
-                android:layout_marginTop="24dp"
-                android:layout_height="wrap_content">
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp">
+
                 <TextView
                     android:id="@+id/YourWallet"
-                    android:layout_width="106.42dp"
-                    android:layout_height="20dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
                     android:text="Your Wallet"
                     android:fontFamily="@font/montserrat400"
                     android:textSize="16sp"
-                    android:layout_below="@id/devider2"
-                    android:layout_marginTop="26dp"
                     android:alpha=".8"/>
 
                 <TextView
@@ -307,24 +285,23 @@
                     android:fontFamily="@font/montserrat600"
                     android:textColor="@color/main_color"
                     android:textSize="16sp"
-                    app:layout_constraintEnd_toEndOf="parent"
-                    android:layout_marginTop="24dp"
-                    android:textAlignment="viewEnd"
-                    android:layout_alignParentEnd="true"/>
+                    app:layout_constraintEnd_toEndOf="parent"/>
             </androidx.constraintlayout.widget.ConstraintLayout>
+
             <Button
                 android:id="@+id/btnCheckout"
                 android:layout_width="255dp"
                 android:layout_height="60dp"
-                android:background="@drawable/roundstyle20"
                 android:layout_gravity="center_horizontal"
+                android:layout_marginTop="75dp"
+                android:background="@drawable/roundstyle20"
                 android:backgroundTint="@color/main_color"
                 android:text="Checkout"
                 android:fontFamily="@font/montserrat500"
                 android:textAllCaps="false"
-                android:textSize="18sp"
-                android:layout_marginTop="75dp"
-                />
+                android:textSize="18sp"/>
+
         </LinearLayout>
     </ScrollView>
+
 </androidx.constraintlayout.widget.ConstraintLayout>
