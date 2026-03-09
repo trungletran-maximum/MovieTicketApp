@@ -62,7 +62,7 @@ public class CheckoutWalletEnoughActivity extends AppCompatActivity {
 
     TextView totalTv, cinemaNameTv, dateTimeTv, seatTv, priceTv;
     TextView yourWallet, idOrder, selectTv;
-    TextView weekendNote; // ✅ thêm ghi chú cuối tuần
+    TextView weekendNote; //  thêm ghi chú cuối tuần
 
     LinearLayout checkoutInfo, checkoutinforView;
     ListView movieInfoView;
@@ -104,7 +104,7 @@ public class CheckoutWalletEnoughActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.checkout_wallet_enough_screen);
 
-        // ===== findViewById (GIỮ NGUYÊN) =====
+        // ===== findViewById  =====
         BtnBack = findViewById(R.id.btnBack);
         BtnCheckOut = findViewById(R.id.btnCheckout);
 
@@ -123,7 +123,7 @@ public class CheckoutWalletEnoughActivity extends AppCompatActivity {
         checkoutinforView = findViewById(R.id.checkoutinfo);
         checkoutInfo = findViewById(R.id.infoLayout);
 
-        weekendNote = findViewById(R.id.weekendNote); // ✅ thêm
+        weekendNote = findViewById(R.id.weekendNote); //  thêm
 
         selectVoucherBtn.setOnClickListener(v -> {
             Intent intent = new Intent(this, DiscountViewAll.class);
@@ -169,11 +169,11 @@ public class CheckoutWalletEnoughActivity extends AppCompatActivity {
 
         price = bundle.getString("price");
 
-        // ===== LOGIC GIÁ (CHỈ THÊM ĐOẠN NÀY) =====
+        // ===== price logic  =====
         total = Integer.parseInt(price) + Integer.parseInt(bundle.getString("total service"));
 
         if (isWeekendFromDate(date)) {
-            total = total * 1.1; // tăng 10%
+            total = total * 1.1; // increase 10%
             weekendNote.setVisibility(View.VISIBLE);
         }
 
@@ -195,7 +195,7 @@ public class CheckoutWalletEnoughActivity extends AppCompatActivity {
 
         BtnBack.setOnClickListener(v -> finish());
 
-        // ===== CHECKOUT (GIỮ NGUYÊN 100%) =====
+        // ===== CHECKOUT  =====
         BtnCheckOut.setOnClickListener(v -> {
             FirebaseRequest.database.collection("Users")
                     .document(FirebaseRequest.mAuth.getUid())
@@ -297,3 +297,5 @@ public class CheckoutWalletEnoughActivity extends AppCompatActivity {
         }
     }
 }
+
+

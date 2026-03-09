@@ -107,7 +107,7 @@ public class TicketDetailActivity extends AppCompatActivity {
             }
         });
         Timestamp time = ticket.getTime();
-        DateFormat dateFormat = new SimpleDateFormat("hh:mm, E MMM dd", Locale.ENGLISH);
+        DateFormat dateFormat = new SimpleDateFormat("HH:mm, E MMM dd", Locale.ENGLISH);
         String timeBooked = dateFormat.format(time.toDate());
         bookDay.setText(timeBooked);
         seatPositon.setText(ticket.getSeat());

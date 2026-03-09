@@ -251,7 +251,7 @@ public class BookSeatActivity extends AppCompatActivity implements View.OnClickL
             view.setBackgroundResource(R.drawable.available_state);
             selectedIds.remove(((TextView) view).getText().toString());
 
-//
+
         } else if ((int) view.getTag() == STATUS_RESERVED) {
             Toast.makeText(this, "Seat " + ((TextView) view).getText().toString() + " is Reserved", Toast.LENGTH_SHORT).show();
 
@@ -286,4 +286,3 @@ public class BookSeatActivity extends AppCompatActivity implements View.OnClickL
         super.onStop();
     }
 }
-// cần tets thêm

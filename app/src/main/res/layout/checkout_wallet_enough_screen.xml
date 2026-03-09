@@ -243,7 +243,7 @@
                     app:layout_constraintEnd_toEndOf="parent"/>
             </androidx.constraintlayout.widget.ConstraintLayout>
 
-            <!-- 🔥 weekendNote ĐƯỢC CHUYỂN XUỐNG ĐÂY -->
+            <!--  weekendNote -->
             <TextView
                 android:id="@+id/weekendNote"
                 android:layout_width="match_parent"

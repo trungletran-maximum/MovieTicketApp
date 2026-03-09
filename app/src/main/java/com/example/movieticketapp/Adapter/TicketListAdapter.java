@@ -68,7 +68,7 @@ public class TicketListAdapter extends ArrayAdapter<Ticket> {
                         nameTextView.setText(value.get("name").toString());
                     if (timeTextView != null){
                         Timestamp time = ve.getTime();
-                        DateFormat dateFormat = new SimpleDateFormat("hh:mm, E MMM dd", Locale.ENGLISH);
+                        DateFormat dateFormat = new SimpleDateFormat("HH:mm, E MMM dd", Locale.ENGLISH);
                         timeTextView.setText(dateFormat.format(time.toDate()));
 
                     }
